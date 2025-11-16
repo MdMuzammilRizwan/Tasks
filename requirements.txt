@@ -1,0 +1,13 @@
+requests 
+beautifulsoup4 
+lxml
+
+
+fastapi 
+uvicorn 
+facenet-pytorch 
+torch 
+torchvision 
+pillow 
+numpy
+python-multipart
